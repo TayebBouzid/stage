@@ -51,11 +51,7 @@ function HomePage() {
     }
   };
 
-  const handleLogout = () => {
-    localStorage.removeItem('token');
-    localStorage.removeItem('username');
-    window.location.href = '/';
-  };
+ 
 
   const filteredTransactions = transactions.filter((tx) => {
     const txDate = new Date(tx.date);
@@ -74,13 +70,13 @@ function HomePage() {
 
   return (
     <>
-      <div className="welcome-header">
+      {/*<div className="welcome-header">
         <h1 className="logo1">Budget<span className="zen">Zen</span></h1>
         <h1>Bienvenue, {username}</h1>
         <button onClick={handleLogout} className="logout-button">
           <span className="logout-icon">↠</span> Déconnexion
         </button>
-      </div>
+      </div>*/}
 
       <div className="home-container">
         <div className="spacer" />

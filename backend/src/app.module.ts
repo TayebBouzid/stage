@@ -12,7 +12,7 @@ import { TransactionModule } from './transaction/transaction.module';
       host: 'localhost',
       port: 5432,
       username: 'postgres',
-      password: 'tayeb123',
+      password: '690913121978asg',
       database: 'mydb',
       autoLoadModels: true,
       synchronize: true,

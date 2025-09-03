@@ -1,0 +1,23 @@
+.welcome-header {
+  display: flex;        
+  justify-content: center;   
+  align-items: center;         
+  z-index: 1000;
+  margin-bottom: 2rem;
+  margin-left: 180px;
+}
+
+.welcome-header h1 {
+  color: white;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+  background-color: #0d3d67;
+  padding: 20px 100px;
+  font-size: 24px;
+  margin: 0;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+}

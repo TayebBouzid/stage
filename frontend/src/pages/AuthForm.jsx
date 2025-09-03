@@ -15,7 +15,7 @@ function AuthForm() {
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (token) {
-      navigate("/home"); 
+      navigate("/"); 
     }
   }, []);
 
@@ -28,7 +28,7 @@ function AuthForm() {
       localStorage.setItem("token", response.data.access_token);
       localStorage.setItem("username", formData.username);
       alert("Login successful!");
-      navigate("/home");
+      navigate("/");
     } catch (error) {
       alert("Login failed");
       console.error(error);

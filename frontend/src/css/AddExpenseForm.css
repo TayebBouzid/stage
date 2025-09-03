@@ -1,3 +1,16 @@
+.modal-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
 
 .expense-form {
   max-width: 500px;
@@ -11,7 +24,7 @@
 .expense-form h2 {
   text-align: center;
   margin-bottom: 1.5rem;
-  color: #007bff;
+  color: #0d3d67;
 }
 
 .expense-form input,
@@ -28,7 +41,7 @@
 .expense-form button {
   width: 100%;
   padding: 0.75rem;
-  background-color: #007bff;
+  background-color: #0d3d67;
   color: white;
   border: none;
   border-radius: 8px;
@@ -38,9 +51,15 @@
 }
 
 .expense-form button:hover {
-  background-color: #0056b3;
+  background-color: #004690;
 }
 button[disabled] {
   opacity: 0.7;
   cursor: not-allowed;
 }
+
+.x {
+  text-align: end;
+  cursor: pointer;
+}
+
