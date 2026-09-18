@@ -45,12 +45,15 @@ body {
 }
 
 .filters-containers {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: flex;        
+  justify-content: center;   
+  align-items: center;         
+  z-index: 1000;
+  margin-bottom: 2rem;
+  margin-left: 180px;
 }
 
-.filterss {
+.filters {
   display: flex;
   gap: 1rem;
   align-items: center;
@@ -64,7 +67,7 @@ body {
   justify-content: center;
 }
 
-.filterss select {
+.filters select {
   padding: 0.6rem 1rem;
   font-size: 1rem;
   border: 1px solid #ccc;
@@ -74,7 +77,7 @@ body {
   transition: border 0.2s ease;
 }
 
-.filterss select:focus {
+.filters select:focus {
   border-color: #0d3d67;
   outline: none;
 }

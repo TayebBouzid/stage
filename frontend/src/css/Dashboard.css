@@ -1,0 +1,153 @@
+body {
+
+  background-color: #f7f7f7;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  width: 85%;
+}
+
+.home-container {
+  max-width: 950px;
+ 
+  display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+}
+
+
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: transparent;
+  border: 2px solid #d1d1d1;
+  padding: 6px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #ffffff;
+  transition: all 0.2s ease;
+  font-size: 16px;
+}
+
+
+.logout-button:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-color: #000;
+}
+
+.logout-icon {
+  font-size: 18px;
+}
+
+.spacer {
+  height: 90px;
+}
+
+
+
+.filterss-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 110%;
+  
+}
+
+.filterss {
+  display: flex;
+  gap: 1rem;
+  padding: 15px 40px;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 970px;
+  width: 100%;
+  justify-content: center;
+}
+
+.filterss select {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fafafa;
+  cursor: pointer;
+  transition: border 0.2s ease;
+}
+
+.filterss select:focus {
+  border-color: #0d3d67;
+  outline: none;
+}
+
+
+
+
+.main-content {
+  margin-top: 20px;
+}
+
+.section-block {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.charts-section {
+  display: flex;        
+  justify-content: center; 
+  gap: 100px;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  width: 150%;
+  margin-left: 0px;
+  height: 50%;
+  
+}
+
+.chart-block {
+  background-color: #ffffff;
+  padding: 90px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  
+  margin-right: 0px;
+  margin-left: 0px;
+    height: 50%;
+    flex: 1;
+    width: auto;
+}
+
+.chart-block h3 {
+  margin-bottom: 5px;
+}
+
+.chart-block p {
+  margin-bottom: 15px;
+  color: #666;
+}
+
+
+
+

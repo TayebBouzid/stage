@@ -6,14 +6,15 @@ export class AuthController {
   constructor(private authService: AuthService) {}
 
   @Post('/signup')
-  async signup(@Body() body: { username: string; password: string }) {
+  async signup(@Body() body: { username: string; email: string; password: string }) {
     console.log('Signup request:', body);
-    return this.authService.signup(body.username, body.password);
+    return this.authService.signup(body.username, body.email, body.password);
   }
 
   @Post('/login')
-  async login(@Body() body: { username: string; password: string }) {
-    console.log('Login request:', body);
-    return this.authService.login(body.username, body.password);
+  // accepts only { email, password }
+  async login(@Body() body: { email: string; password: string }) {
+    console.log('Login request:', { email: body.email });
+    return this.authService.login(body.email, body.password);
   }
 }

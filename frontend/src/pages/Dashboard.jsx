@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import ChartsSection from "../components/ChartsSection";
+import '../css/Dashboard.css';
 
 function Dashboard() {
   const [transactions, setTransactions] = useState([]);
@@ -49,8 +50,8 @@ function Dashboard() {
   return (
     <>
       <div className="home-container">
-        <div className="filters-container">
-          <div className="filters">
+        <div className="filterss-container">
+          <div className="filterss">
             <select
               value={selectedMonth}
               onChange={(e) => setSelectedMonth(e.target.value)}

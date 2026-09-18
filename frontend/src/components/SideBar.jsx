@@ -26,7 +26,7 @@ const Sidebar = () => {
             to="/transaction"
             className={({ isActive }) => (isActive ? "active" : "")}
           >
-            Liste de Dépense
+            Liste des Dépense
           </NavLink>
         </nav>
       </div>

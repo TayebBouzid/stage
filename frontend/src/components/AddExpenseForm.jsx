@@ -85,7 +85,7 @@ function AddExpenseForm({ editingTransaction, onSubmit, onClose }) {
   return (
     <div className="modal-container">
       <form className="expense-form" onSubmit={handleSubmit}>
-        <p className="x" onClick={onClose}>X</p>
+        <p className="x" onClick={onClose}>🗙</p>
         <h2>
           {editingTransaction ? "Modifier la dépense" : "Ajouter une dépense"}
         </h2>

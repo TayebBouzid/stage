@@ -8,9 +8,16 @@ function AuthForm() {
   const [isLogin, setIsLogin] = useState(true);
   const [formData, setFormData] = useState({
     username: "",
+    email: "",
     password: "",
     confirmPassword: "",
   });
+  useEffect(() => {
+    document.body.classList.add("AuthForm");
+    return () => {
+      document.body.classList.remove("AuthForm");
+    };
+  }, []);
 
   useEffect(() => {
     const token = localStorage.getItem("token");
@@ -22,11 +29,14 @@ function AuthForm() {
   const handleLogin = async () => {
     try {
       const response = await axios.post("http://localhost:3000/auth/login", {
-        username: formData.username,
+        email: formData.email,
         password: formData.password,
       });
       localStorage.setItem("token", response.data.access_token);
-      localStorage.setItem("username", formData.username);
+      // store username returned by server if provided
+      if (response.data.username) {
+        localStorage.setItem("username", response.data.username);
+      }
       alert("Login successful!");
       navigate("/");
     } catch (error) {
@@ -44,6 +54,7 @@ function AuthForm() {
     try {
       await axios.post("http://localhost:3000/auth/signup", {
         username: formData.username,
+        email: formData.email,
         password: formData.password,
       });
 
@@ -68,11 +79,12 @@ function AuthForm() {
           {isLogin ? (
             <div className="form">
               <h2>Login Form</h2>
+              
               <input
-                type="text"
-                placeholder="UserName"
-                value={formData.username}
-                onChange={(e) => setFormData({ ...formData, username: e.target.value })}
+                type="email"
+                placeholder="Email"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               />
               <input
                 type="password"
@@ -86,6 +98,12 @@ function AuthForm() {
           ) : (
             <div className="form">
               <h2>SignUp Form</h2>
+              <input
+                type="email"
+                placeholder="Email"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              />
               <input
                 type="text"
                 placeholder="UserName"
